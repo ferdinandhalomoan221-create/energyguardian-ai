@@ -3,8 +3,14 @@
 Aplikasi monitoring dan deteksi anomali konsumsi energi gedung/fasilitas berbasis dashboard Streamlit (dataset: UCI Appliances Energy Prediction).
 
 ## Cara Akses Produk (Tanpa Terminal)
-- Buka link aplikasi yang sudah di-deploy di Streamlit Community Cloud (atau gunakan link demo yang dibagikan saat presentasi).
+- **Live App (Zero-Install):** [https://energyguardian-ai-otpar6fqnrvpdkayrgmpad.streamlit.app/](https://energyguardian-ai-otpar6fqnrvpdkayrgmpad.streamlit.app/)
 - Di halaman utama, user bisa memilih mode/skenario uji, mengatur threshold `|residual|`, melihat grafik *Expected vs Actual*, mengecek rekomendasi tindakan, dan mencentang verifikasi *human-in-the-loop*.
+
+### Demo User Flow
+1. Buka URL aplikasi di browser (tanpa instalasi lokal).
+2. Pilih skenario/rentang data dan periksa grafik *Expected vs Actual*.
+3. Geser ambang `|residual|` untuk menyaring titik anomali.
+4. Lakukan *human review* pada temuan sebelum ditindaklanjuti.
 
 ## Ringkasan Hasil Uji
 - Dataset terpakai: 19.729 baris (`train=13810`, `val=2959`, `test=2960`).
@@ -22,13 +28,7 @@ Aplikasi monitoring dan deteksi anomali konsumsi energi gedung/fasilitas berbasi
 - `artifacts/`: artefak model tersimpan
 - `reports/`: kartu dokumentasi & log eksperimen
 
-## Menjalankan Lokal (Khusus Developer)
-```cmd
-.venv\Scripts\activate
-streamlit run src\app.py
-
-## Cara Akses Produk & Deliverables UAS
-- **Live App (Zero-Install):** `https://energyguardian-ai.streamlit.app` *(sesuaikan dengan URL asli Streamlit Cloud)*
+## Deliverables UAS
 - **Notebook Eksperimen / Training:** `src/train_baseline.py`, `src/train_v2.py`, `src/sanity_check.py` *(atau cantumkan link notebook jika ada)*
 - **Model / Artefak:** `artifacts/` *(atau link eksternal jika terpisah)*
 - **Video Demo (<= 3 menit):** `[ISI LINK YOUTUBE/DRIVE]`
@@ -41,11 +41,7 @@ streamlit run src\app.py
   - `reports/user_test_log.md`
   - `reports/ai_usage_log.md`
 
-### Demo User Flow
-1. Buka URL aplikasi di browser (tanpa instalasi lokal).
-2. Pilih skenario/rentang data dan periksa grafik *Expected vs Actual*.
-3. Geser ambang `|residual|` untuk menyaring titik anomali.
-4. Lakukan *human review* pada temuan sebelum ditindaklanjuti.
-
-
-
+## Menjalankan Lokal (Khusus Developer)
+```cmd
+.venv\Scripts\activate
+streamlit run src\app.py
