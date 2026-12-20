@@ -27,3 +27,25 @@ Aplikasi monitoring dan deteksi anomali konsumsi energi gedung/fasilitas berbasi
 .venv\Scripts\activate
 streamlit run src\app.py
 
+## Cara Akses Produk & Deliverables UAS
+- **Live App (Zero-Install):** `https://energyguardian-ai.streamlit.app` *(sesuaikan dengan URL asli Streamlit Cloud)*
+- **Notebook Eksperimen / Training:** `src/train_baseline.py`, `src/train_v2.py`, `src/sanity_check.py` *(atau cantumkan link notebook jika ada)*
+- **Model / Artefak:** `artifacts/` *(atau link eksternal jika terpisah)*
+- **Video Demo (<= 3 menit):** `[ISI LINK YOUTUBE/DRIVE]`
+- **Presentasi (<= 5 slide):** `[ISI LINK SLIDE/PDF]`
+- **Dokumentasi Kartu & Log:**
+  - `reports/dataset_card.md`
+  - `reports/model_card.md`
+  - `reports/decision_card.md`
+  - `reports/sdg_impact_card.md`
+  - `reports/user_test_log.md`
+  - `reports/ai_usage_log.md`
+
+### Demo User Flow
+1. Buka URL aplikasi di browser (tanpa instalasi lokal).
+2. Pilih skenario/rentang data dan periksa grafik *Expected vs Actual*.
+3. Geser ambang `|residual|` untuk menyaring titik anomali.
+4. Lakukan *human review* pada temuan sebelum ditindaklanjuti.
+
+
+
